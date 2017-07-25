@@ -1,4 +1,4 @@
-# Welcome to the totoro-totorobot-robotarm wiki!
+# Welcome to the TotoRobot wiki!
 
 We will use this robot arm: https://www.thingiverse.com/thing:1454048
 
