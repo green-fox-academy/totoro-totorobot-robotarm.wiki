@@ -69,3 +69,6 @@ Idő: 5-10 perc
 ### G-code
 * [G-code sender](https://chrome.google.com/webstore/detail/gcode-sender/ngncibnakmabjlfpadjagnbdjbhoelom) Google Chrome app to send send G-code to CNCs.
 * [G-code sender](https://github.com/MarginallyClever/GcodeSender) G-code sender web app via serial interface.
+
+### Feedback loop
+* [Feedback with servos](https://learn.adafruit.com/analog-feedback-servos/about-servos-and-feedback) Servos and feedback examples based on arduino code
