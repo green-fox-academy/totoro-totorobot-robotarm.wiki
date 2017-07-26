@@ -16,6 +16,8 @@ Save the links here. Organize materials into categories and always write some se
 
 * http://www.eezyrobots.it/eba_mk2.html (assemblage of the robot arm - if its going to be needed later)
 * http://www.instructables.com/id/EEZYbotARM/ (some useful stuff - discussing, pics, infos..)
+* http://www.instructables.com/id/EEZYbotARM-Mk2-3D-Printed-Robot/#step6 (some more Xtra - for Maestro Servo Controller)
+* https://www.pololu.com/product/1352 (this is the device for the previous)
 
 **Hardware**
 * Servos for turning the arms and operating the clamp: [995 servo](http://www.towerpro.com.tw/product/mg995/) or [946R servo](http://www.towerpro.com.tw/product/mg946r/)
