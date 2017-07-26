@@ -62,3 +62,6 @@ Idő: sok
 - http://www.ivanov.eu/?q=node/1399
 Hobbi léptető és szervo motorok Youtube videóval, Arduino példakóddal.
 Idő: 5-10 perc
+
+### Kinematics
+* [Denavit-Hartenberg parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters) How to transform different coordinate systems in robot kinematics
