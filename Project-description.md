@@ -38,3 +38,7 @@ The main goals are:
   - javascript
 - back-end
   - lwIP
+
+## Hardware
+- 3 x [995 servo](http://www.towerpro.com.tw/product/mg995/) or [946R servo](http://www.towerpro.com.tw/product/mg946r/)
+- 1 x [SG90 servo](http://www.towerpro.com.tw/product/sg90-analog/)
