@@ -3,7 +3,7 @@
 ## Basics
 
 * We will use this robot arm: https://www.thingiverse.com/thing:1454048
-* Project descripion page
+* Project descripion [page](Project-description)
 
 
 ## Research materials
@@ -13,3 +13,7 @@ You can upload documents into this Google drive: <https://drive.google.com/drive
 
 ### Links
 Save the links here. Organize materials into categories and always write some sentences about the link.
+
+**Hardware**
+* Servos for turning the arms and operating the clamp: [995 servo](http://www.towerpro.com.tw/product/mg995/) or [946R servo](http://www.towerpro.com.tw/product/mg946r/)
+* Servo for rotating the body along vertical axis: [SG90 servo](http://www.towerpro.com.tw/product/sg90-analog/)
