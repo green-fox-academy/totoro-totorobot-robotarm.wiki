@@ -22,10 +22,11 @@ Save the links here. Organize materials into categories and always write some se
 * [How do servos work](https://www.youtube.com/watch?v=J8atdmEqZsc) You tube video explaining the basics of the servos we are going to use
 
 **Servo motor**
+
 1.
 - https://chemplex.hu/specialis-hajtas/szervomotor
 - https://chemplex.hu/storage/app/media/dokumentum/ASDA-A2_katal%C3%B3gus_(angol).pdf
-Rövid, tömör és közérthető áttekintés a szervomtorokról. Adatlap is van, amelyen megtalálhatók a szervomotorok legfontosabb paraméretei. 
+Rövid, tömör és közérthető áttekintés a szervomtorokról. Adatlap is van, amelyen megtalálhatók a szervomotorok legfontosabb paraméretei.
 Idő: 5 perc
 	
 2.
