@@ -65,3 +65,7 @@ Idő: 5-10 perc
 
 ### Kinematics
 * [Denavit-Hartenberg parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters) How to transform different coordinate systems in robot kinematics
+
+### G-code
+* [G-code sender](https://chrome.google.com/webstore/detail/gcode-sender/ngncibnakmabjlfpadjagnbdjbhoelom) Google Chrome app to send send G-code to CNCs.
+* [G-code sender](https://github.com/MarginallyClever/GcodeSender) G-code sender web app via serial interface.
