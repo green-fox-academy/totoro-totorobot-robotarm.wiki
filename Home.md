@@ -22,6 +22,8 @@ Save the links here. Organize materials into categories and always write some se
 * http://www.instructables.com/id/App-Controlled-Robotic-Arm-Blynk/ (some fancy and rich package with code, and app)
 * http://www.blynk.cc/ (this is the app - maybe its free yet)
 
+* https://www.youtube.com/watch?v=tiKDHbBrFrU (this is a video how to create Android apps - MIT Appinventor 2)
+
 **Hardware**
 * Servos for turning the arms and operating the clamp: [995 servo](http://www.towerpro.com.tw/product/mg995/) or [946R servo](http://www.towerpro.com.tw/product/mg946r/)
 * Servo for rotating the body along vertical axis: [SG90 servo](http://www.towerpro.com.tw/product/sg90-analog/)
