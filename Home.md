@@ -20,3 +20,36 @@ Save the links here. Organize materials into categories and always write some se
 * Servos for turning the arms and operating the clamp: [995 servo](http://www.towerpro.com.tw/product/mg995/) or [946R servo](http://www.towerpro.com.tw/product/mg946r/)
 * Servo for rotating the body along vertical axis: [SG90 servo](http://www.towerpro.com.tw/product/sg90-analog/)
 * [How do servos work](https://www.youtube.com/watch?v=J8atdmEqZsc) You tube video explaining the basics of the servos we are going to use
+
+**Servo motor**
+1.
+- https://chemplex.hu/specialis-hajtas/szervomotor
+- https://chemplex.hu/storage/app/media/dokumentum/ASDA-A2_katal%C3%B3gus_(angol).pdf
+Rövid, tömör és közérthető áttekintés a szervomtorokról. Adatlap is van, amelyen megtalálhatók a szervomotorok legfontosabb paraméretei. 
+Idő: 5 perc
+	
+2.
+- https://www.cncpart.hu/leptetomotor-vagy-szervo
+A léptető- és szervomotorok közti legfontosabb különbségek táblázatos formában.
+Idő: 3 perc
+	
+3.
+- http://www.q-tech.hu/pdf/PR/Villamos%20hajtasok%20es%20mozgasvezerlok-1.pdf
+- http://www.q-tech.hu/pdf/PR/Villamos%20hajtasok%20es%20mozgasvezerlok-8.pdf
+6 oldalas részletes, szakmai összefoglaló a szervómotorokról és fajtáikról.
+Idő: 10-20 perc 
+	
+4.
+- http://www.mogi.bme.hu/TAMOP/digitalis_szervo_hajtasok/book.html
+- http://www.uni-miskolc.hu/~elkrad/Vill-hajtasok.pdf
+- http://users.atw.hu/mozso/villanymotorok.pdf
+- http://www.tankonyvtar.hu/hu/tartalom/tamop412A/2010-0017_49_elektrotechnika_II/ch07.html
+Egyetemi jegyzetek a villany- és szervomotorokról. A fizikai műkődési elvűk, paramétereik és fajtáik, felhasználási területük is részletezve van. Részletes, ha valaki mélyebben meg akarja érteni.
+Idő: sok
+	
+5. 
+- https://www.hobbielektronika.hu/cikkek/will-i_v20_robotika_es_avr_kezdoknek.html?pg=7
+- http://harsanyireka.blog.hu/2014/06/21/12_153
+- http://www.ivanov.eu/?q=node/1399
+Hobbi léptető és szervo motorok Youtube videóval, Arduino példakóddal.
+Idő: 5-10 perc
