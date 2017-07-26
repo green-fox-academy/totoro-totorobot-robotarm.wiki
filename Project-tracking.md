@@ -6,7 +6,7 @@
 
 * research and system architecture finished
 * servos can be controlled indivdually
-* robot can be controlled joints individually
+* robot can be controlled by joints individually
 * robot can be controlled by actuator xyz coordinates
 
 ### 25 August 2017
