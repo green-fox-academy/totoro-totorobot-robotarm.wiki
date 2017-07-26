@@ -15,6 +15,7 @@ You can upload documents into this Google drive: <https://drive.google.com/drive
 Save the links here. Organize materials into categories and always write some sentences about the link.
 
 * http://www.eezyrobots.it/eba_mk2.html (assemblage of the robot arm - if its going to be needed later)
+* http://www.instructables.com/id/EEZYbotARM/ (some useful stuff - discussing, pics, infos..)
 
 **Hardware**
 * Servos for turning the arms and operating the clamp: [995 servo](http://www.towerpro.com.tw/product/mg995/) or [946R servo](http://www.towerpro.com.tw/product/mg946r/)
