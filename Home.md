@@ -74,5 +74,5 @@ Idő: 5-10 perc
 * [Feedback with servos](https://learn.adafruit.com/analog-feedback-servos/about-servos-and-feedback) Servos and feedback examples based on arduino code
 
 ### PWM sample code for STM32F4
-* https://stm32f4-discovery.net/2014/10/library-42-control-rc-servo-stm32f4/ Control RC servo with STM32F4
-* https://github.com/wendlers/stm32-pwm-servo-sample Github stm32-pwm-servo-sample
+* [STM32F4 Discovery](https://stm32f4-discovery.net/2014/10/library-42-control-rc-servo-stm32f4/) Control RC servo with STM32F4
+* [Github code](https://github.com/wendlers/stm32-pwm-servo-sample) stm32-pwm-servo-sample
