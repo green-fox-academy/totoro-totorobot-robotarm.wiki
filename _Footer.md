@@ -1,1 +1,3 @@
-TotoROBOT TEAM 2017
+(c) TotoROBOT TEAM 2017
+
+***
