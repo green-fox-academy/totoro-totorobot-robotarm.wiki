@@ -1,3 +1,3 @@
 ***
-**TotoROBOT TEAM 2017**
+**2017 TotoROBOT TEAM**
 ***
