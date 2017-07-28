@@ -11,3 +11,9 @@
 * [Control RC servo with STM32F4](https://stm32f4-discovery.net/2014/10/library-42-control-rc-servo-stm32f4/)
 * [stm32f429 eaxamples](https://github.com/MaJerle/stm32f429) A useful Github links with lot of examples.
 * [stm32-pwm-servo-sample](https://github.com/wendlers/stm32-pwm-servo-sample)
+
+## Servo settings - TowerPro MG995
+* A PWM period of 20ms
+* The minimum pulse width is ~675us (corresponds to -90 deg)
+* The maximum pulse width is ~2830us (corresponding to +90 deg)
+* When the pulse width is outside of this range, control of the servo becomes unresponsive
