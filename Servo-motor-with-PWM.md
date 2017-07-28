@@ -1,3 +1,8 @@
+## Basics
+
+* [PWM  remember](https://github.com/greenfox-academy/teaching-materials/tree/master/workshop/hardware/PWM) Atmega examples
+* [STM32 board practice](https://github.com/greenfox-academy/teaching-materials/tree/master/project/hardware/stm32-closed-control-loop) STM32 example
+
 ## Set up PWM on STM32 board
 
 * [STM32CubeMX Tutorial Series: PWM](http://www.waveshare.com/wiki/STM32CubeMX_Tutorial_Series:_PWM)
