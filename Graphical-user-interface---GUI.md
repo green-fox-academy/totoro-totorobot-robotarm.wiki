@@ -3,5 +3,7 @@
 * [wikipedia](https://en.wikipedia.org/wiki/Graphical_user_interface)
 
 # Embedded Wizard
-* [GUI video tutorial](https://www.youtube.com/watch?v=BJ6oXZlA7X8)
 * [EW homepage](https://www.embedded-wizard.de/)
+* [download](https://www.embedded-wizard.de/tryout.html) GUI application. It is free, compatible with STM32 board, but you need sign up.
+
+* [GUI video tutorial](https://www.youtube.com/watch?v=BJ6oXZlA7X8)
