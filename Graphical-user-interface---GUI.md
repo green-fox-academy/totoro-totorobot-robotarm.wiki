@@ -3,8 +3,8 @@
 * [wikipedia](https://en.wikipedia.org/wiki/Graphical_user_interface)
 
 # Embedded Wizard
-* [EW homepage](https://www.embedded-wizard.de/)
-* [download](https://www.embedded-wizard.de/tryout.html) GUI application. It is free, compatible with STM32 board, but you need sign up.
+- [EW homepage](https://www.embedded-wizard.de/)
+- [download](https://www.embedded-wizard.de/tryout.html) GUI application. It is free, compatible with STM32 board, but you need sign up.
 
 STEPS:
    - Select our board: STM32F746 Discovery Board
