@@ -5,10 +5,12 @@
 # Embedded Wizard
 * [EW homepage](https://www.embedded-wizard.de/)
 * [download](https://www.embedded-wizard.de/tryout.html) GUI application. It is free, compatible with STM32 board, but you need sign up.
-** Select out board: STM32F746 Discovery Board
-** After download start the installaition. It takes appr. 30 s.
-** Unzip the other download folder.
-** Read the .txt file.
-** Copy the .bin file to the board folder. After 30 sec the example starts run on the board.
+
+STEPS:
+* Select out board: STM32F746 Discovery Board
+* After download start the installaition. It takes appr. 30 s.
+* Unzip the other download folder.
+* Read the .txt file.
+* Copy the .bin file to the board folder. After 30 sec the example starts run on the board.
 
 * [GUI video tutorial](https://www.youtube.com/watch?v=BJ6oXZlA7X8)
