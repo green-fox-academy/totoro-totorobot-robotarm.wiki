@@ -14,3 +14,4 @@
    - Copy the .bin file to the board folder. After 30 sec the example starts run on the board.
 
 * [GUI video tutorial](https://www.youtube.com/watch?v=BJ6oXZlA7X8)
+* [EW knowledge base](https://doc.embedded-wizard.de/)
