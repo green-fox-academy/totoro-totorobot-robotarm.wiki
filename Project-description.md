@@ -42,3 +42,7 @@ The main goals are:
 ## Hardware
 - 3 x [995 servo](http://www.towerpro.com.tw/product/mg995/) or [946R servo](http://www.towerpro.com.tw/product/mg946r/)
 - 1 x [SG90 servo](http://www.towerpro.com.tw/product/sg90-analog/)
+
+## Pin setup
+* ADC: A0, A1, A2, A3
+* PWM: D3, D6, D9, D10
