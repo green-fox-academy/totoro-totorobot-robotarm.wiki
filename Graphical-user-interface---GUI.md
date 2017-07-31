@@ -22,7 +22,7 @@ In order to get started with Embedded Wizard Studio, please download the Evaluat
 
 As you intent to evaluate Embedded Wizard on an embedded system as well, please download the following files and follow the instructions carefully. 
 * [Embedded Wizard Platform Package for STM32](https://mail.google.com/_/scs/mail-static/_/js/k=gmail.main.hu.DCN4IiaKMiM.O/m=pds,pdl,pdit,m_i,pdt,t,it/am=rcA8SL4fAhzMAGObTiDM_J-_fBoe9vzmf_8AclTAF-Df3P8T-HEAAAAAAAAAAAAAAAAAAABgi-IT/rt=h/d=1/rs=AHGWq9AAhrIMQankUp7eevj1_zHzFWongw)
-* [Embedded Wizard Build Environment for STM32F746 Discovery Board](Embedded Wizard Build Environment for STM32F746 Discovery Board)
+* [Embedded Wizard Build Environment for STM32F746 Discovery Board](https://mail.google.com/_/scs/mail-static/_/js/k=gmail.main.hu.DCN4IiaKMiM.O/m=pds,pdl,pdit,m_i,pdt,t,it/am=rcA8SL4fAhzMAGObTiDM_J-_fBoe9vzmf_8AclTAF-Df3P8T-HEAAAAAAAAAAAAAAAAAAABgi-IT/rt=h/d=1/rs=AHGWq9AAhrIMQankUp7eevj1_zHzFWongw)
 * [Getting started with STM32F746 Discovery](https://doc.embedded-wizard.de/getting-started-stm32f746-discovery?v=8.20)
 
 * [GUI video tutorial](https://www.youtube.com/watch?v=BJ6oXZlA7X8)
