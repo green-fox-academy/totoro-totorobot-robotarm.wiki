@@ -8,8 +8,8 @@
 
 * **STEPS:**
    - Select our board: STM32F746 Discovery Board
-   - After download start the installaition. It takes appr. 30 s.
-   - Unzip the other download folder.
+   - After download start the installation. It takes appr. 30 s.
+   - Unzip the other downloaded folder.
    - Read the .txt file.
    - Copy the .bin file to the board folder. After 30 sec the example starts run on the board.
 
