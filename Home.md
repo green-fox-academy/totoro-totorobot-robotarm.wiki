@@ -2,7 +2,7 @@
 
 ## Basics
 
-* We will use this robot arm: https://www.thingiverse.com/thing:1454048
+* We will use this robot arm: https://www.thingiverse.com/thing:1454048 It is a 1:5 scaled down version of the [ABB IRB460](http://new.abb.com/products/robotics/industrial-robots/irb-460) industrial palletizer robot
 * Project descripion [page](Project-description)
 
 
@@ -65,6 +65,7 @@ Idő: 5-10 perc
 
 ### Kinematics
 * [Denavit-Hartenberg parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters) How to transform different coordinate systems in robot kinematics
+* [Reverse kinematics for EEZYbotArm MK2](https://github.com/lamjonah/ThisArm_Firmware/blob/master/ReadMe.md)
 
 ### G-code
 * [G-code sender](https://chrome.google.com/webstore/detail/gcode-sender/ngncibnakmabjlfpadjagnbdjbhoelom) Google Chrome app to send send G-code to CNCs.
