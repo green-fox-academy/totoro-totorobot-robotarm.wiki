@@ -23,7 +23,7 @@
 ### G-code
 * [G-code sender](https://chrome.google.com/webstore/detail/gcode-sender/ngncibnakmabjlfpadjagnbdjbhoelom) Google Chrome app to send send G-code to CNCs.
 * [G-code sender](https://github.com/MarginallyClever/GcodeSender) G-code sender web app via serial interface.
-* [G-code overview](Explains how G-code works.) Although it is for a 3D printer it will work for us too.
+* [RepRap wiki](http://reprap.org/wiki/G-code) Explains how G-code works. Although it is for a 3D printer it will work for us too.
 
 ## Apps
 * http://www.instructables.com/id/App-Controlled-Robotic-Arm-Blynk/ (some fancy and rich package with code, and app)
