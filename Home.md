@@ -22,6 +22,8 @@
 * How to Calculate a Robot's Forward Kinematics in 5 Easy Steps
 (http://blog.robotiq.com/how-to-calculate-a-robots-forward-kinematics-in-5-easy-steps)
 * Simplest calculation for Autonomous Robotic Arm (https://www.youtube.com/watch?v=dFvAl-D9-c4)
+* David Millard: The Mathematics of Robots' Art (https://www.youtube.com/watch?v=btCjZyQmZd4)
+* Computer Vision Controlled Robot Arm (https://www.youtube.com/watch?v=GL4GasN--xw)
 
 ### G-code
 * [G-code sender](https://chrome.google.com/webstore/detail/gcode-sender/ngncibnakmabjlfpadjagnbdjbhoelom) Google Chrome app to send send G-code to CNCs.
