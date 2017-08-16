@@ -19,6 +19,8 @@
 * [Denavit-Hartenberg parameters](https://en.wikipedia.org/wiki/Denavit%E2%80%93Hartenberg_parameters) How to transform different coordinate systems in robot kinematics
 * [Reverse kinematics for EEZYbotArm MK2](https://github.com/lamjonah/ThisArm_Firmware/blob/master/ReadMe.md)
 * [2 DOF robot arm forward and reverse kinematics, pdf](http://www.hessmer.org/uploads/RobotArm/Inverse%2520Kinematics%2520for%2520Robot%2520Arm.pdf)
+*How to Calculate a Robot's Forward Kinematics in 5 Easy Steps
+(http://blog.robotiq.com/how-to-calculate-a-robots-forward-kinematics-in-5-easy-steps)
 
 ### G-code
 * [G-code sender](https://chrome.google.com/webstore/detail/gcode-sender/ngncibnakmabjlfpadjagnbdjbhoelom) Google Chrome app to send send G-code to CNCs.
