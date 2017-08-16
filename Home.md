@@ -21,6 +21,7 @@
 * [2 DOF robot arm forward and reverse kinematics, pdf](http://www.hessmer.org/uploads/RobotArm/Inverse%2520Kinematics%2520for%2520Robot%2520Arm.pdf)
 * How to Calculate a Robot's Forward Kinematics in 5 Easy Steps
 (http://blog.robotiq.com/how-to-calculate-a-robots-forward-kinematics-in-5-easy-steps)
+* Simplest calculation for Autonomous Robotic Arm (https://www.youtube.com/watch?v=dFvAl-D9-c4)
 
 ### G-code
 * [G-code sender](https://chrome.google.com/webstore/detail/gcode-sender/ngncibnakmabjlfpadjagnbdjbhoelom) Google Chrome app to send send G-code to CNCs.
